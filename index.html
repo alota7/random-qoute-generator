@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Random Quote Generator</title>
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500&family=Poppins:wght@500;600;700&display=swap" rel="stylesheet">
+    <!-- Boxicons for icons -->
+    <link href='https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css' rel='stylesheet'>
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="dark-theme">
+    <div class="app-container">
+        
+        <!-- Header / Theme Toggle -->
+        <header class="top-bar">
+            <h1 class="logo"><i class='bx bxs-quote-alt-left'></i> QuoteGen</h1>
+            <div class="controls-top">
+                <button id="themeToggleBtn" class="icon-btn" title="Toggle Theme" aria-label="Toggle Theme">
+                    <i class='bx bx-sun'></i>
+                </button>
+            </div>
+        </header>
+
+        <!-- Main Quote Card -->
+        <main class="quote-card-container">
+            <div class="quote-card" id="quoteCard">
+                <div class="quote-content fade-in" id="quoteContent">
+                    <i class='bx bxs-quote-alt-left quote-icon'></i>
+                    <p class="quote-text" id="quoteText">Loading inspiration...</p>
+                    <p class="quote-author" id="quoteAuthor">- ...</p>
+                </div>
+                
+                <div class="quote-actions">
+                    <div class="action-buttons-left">
+                        <button id="copyBtn" class="icon-btn secondary-btn" title="Copy Quote" aria-label="Copy Quote">
+                            <i class='bx bx-copy'></i>
+                        </button>
+                        <button id="shareBtn" class="icon-btn secondary-btn" title="Share on Twitter" aria-label="Share Quote">
+                            <i class='bx bxl-twitter'></i>
+                        </button>
+                        <button id="likeBtn" class="icon-btn secondary-btn" title="Like Quote" aria-label="Like Quote">
+                            <i class='bx bx-heart'></i>
+                        </button>
+                    </div>
+                    
+                    <button id="newQuoteBtn" class="primary-btn">
+                        <span>New Quote</span> <i class='bx bx-refresh'></i>
+                    </button>
+                </div>
+            </div>
+
+            <!-- Auto-play control -->
+            <div class="auto-play-container">
+                <label class="switch">
+                    <input type="checkbox" id="autoPlayToggle">
+                    <span class="slider round"></span>
+                </label>
+                <span class="auto-play-label">Auto-play (8s)</span>
+                <div class="progress-bar-container hidden" id="progressBarContainer">
+                    <div class="progress-bar" id="progressBar"></div>
+                </div>
+            </div>
+        </main>
+        
+        <footer>
+            <p>CodeAlpha_Task2_RandomQuoteGenerator</p>
+        </footer>
+    </div>
+
+    <!-- Toast Notification -->
+    <div class="toast" id="toast">Copied to clipboard!</div>
+
+    <!-- Custom Script -->
+    <script src="script.js"></script>
+</body>
+</html>
